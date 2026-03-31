@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh run:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(claude mcp:*)",
+      "mcp__claude_ai_Atlassian__getAccessibleAtlassianResources",
+      "mcp__claude_ai_Atlassian__searchJiraIssuesUsingJql",
+      "mcp__claude_ai_Atlassian__getJiraIssue",
+      "Bash(bun run:*)",
+      "mcp__jira__jira_ticket_info",
+      "Bash(find /Users/dennischatham/apps/candosa-design -name *.tsx -path */fox-ui/*)",
+      "Bash(find /Users/dennischatham/apps/candosa-design -name table* -o -name Table*)"
+    ],
+    "additionalDirectories": [
+      "/Users/dennischatham/apps/candosa_offsite_files/offsite-main/src/pages",
+      "/Users/dennischatham/apps/candosa-design"
+    ]
+  }
+}

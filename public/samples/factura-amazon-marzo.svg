@@ -1,0 +1,94 @@
+&lt;svg width="600" height="840" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;rect width="600" height="840" fill="#ffffff"/&gt;
+  &lt;rect x="20" y="20" width="560" height="800" fill="none" stroke="#cccccc" stroke-width="1"/&gt;
+
+  &lt;!-- Amazon header --&gt;
+  &lt;rect x="40" y="40" width="520" height="50" rx="4" fill="#232F3E"/&gt;
+  &lt;text x="60" y="72" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#FF9900"&gt;amazon&lt;/text&gt;
+  &lt;text x="165" y="72" font-family="Arial, sans-serif" font-size="14" fill="#ffffff"&gt;business&lt;/text&gt;
+  &lt;text x="540" y="72" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#ffffff"&gt;FACTURA&lt;/text&gt;
+
+  &lt;!-- Invoice details --&gt;
+  &lt;text x="40" y="120" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333"&gt;DATOS DE LA FACTURA&lt;/text&gt;
+
+  &lt;text x="40" y="145" font-family="Arial, sans-serif" font-size="11"&gt;N. Factura:&lt;/text&gt;
+  &lt;text x="200" y="145" font-family="Arial, sans-serif" font-size="11" font-weight="bold"&gt;AMZ-2026-0313-9921&lt;/text&gt;
+
+  &lt;text x="40" y="165" font-family="Arial, sans-serif" font-size="11"&gt;Fecha emision:&lt;/text&gt;
+  &lt;text x="200" y="165" font-family="Arial, sans-serif" font-size="11"&gt;13/03/2026&lt;/text&gt;
+
+  &lt;text x="40" y="185" font-family="Arial, sans-serif" font-size="11"&gt;Fecha vencimiento:&lt;/text&gt;
+  &lt;text x="200" y="185" font-family="Arial, sans-serif" font-size="11"&gt;13/04/2026&lt;/text&gt;
+
+  &lt;text x="350" y="145" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333"&gt;PROVEEDOR&lt;/text&gt;
+  &lt;text x="350" y="165" font-family="Arial, sans-serif" font-size="11"&gt;Amazon Business Spain&lt;/text&gt;
+  &lt;text x="350" y="180" font-family="Arial, sans-serif" font-size="9" fill="#666"&gt;NIF: B-12345678&lt;/text&gt;
+  &lt;text x="350" y="195" font-family="Arial, sans-serif" font-size="9" fill="#666"&gt;C/ Comercio 45, 28001 Madrid&lt;/text&gt;
+
+  &lt;line x1="40" y1="210" x2="560" y2="210" stroke="#ccc" stroke-width="1"/&gt;
+
+  &lt;!-- Client --&gt;
+  &lt;text x="40" y="235" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333"&gt;CLIENTE&lt;/text&gt;
+  &lt;text x="40" y="255" font-family="Arial, sans-serif" font-size="11"&gt;Carlos Ruiz Sanchez&lt;/text&gt;
+  &lt;text x="40" y="270" font-family="Arial, sans-serif" font-size="9" fill="#666"&gt;NIF: 87654321B&lt;/text&gt;
+  &lt;text x="40" y="285" font-family="Arial, sans-serif" font-size="9" fill="#666"&gt;C/ Tecnologia 12, 08001 Barcelona&lt;/text&gt;
+
+  &lt;line x1="40" y1="305" x2="560" y2="305" stroke="#ccc" stroke-width="1"/&gt;
+
+  &lt;!-- Items header --&gt;
+  &lt;rect x="40" y="315" width="520" height="25" fill="#f5f5f5"/&gt;
+  &lt;text x="50" y="332" font-family="Arial, sans-serif" font-size="10" font-weight="bold"&gt;Concepto&lt;/text&gt;
+  &lt;text x="340" y="332" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="end"&gt;Ud.&lt;/text&gt;
+  &lt;text x="430" y="332" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="end"&gt;Precio&lt;/text&gt;
+  &lt;text x="550" y="332" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="end"&gt;Total&lt;/text&gt;
+
+  &lt;!-- Items --&gt;
+  &lt;text x="50" y="365" font-family="Arial, sans-serif" font-size="11"&gt;AWS EC2 Instance (m5.large) - Mar&lt;/text&gt;
+  &lt;text x="340" y="365" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;1&lt;/text&gt;
+  &lt;text x="430" y="365" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;142,50 EUR&lt;/text&gt;
+  &lt;text x="550" y="365" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;142,50 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="390" font-family="Arial, sans-serif" font-size="11"&gt;AWS S3 Storage (500GB)&lt;/text&gt;
+  &lt;text x="340" y="390" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;1&lt;/text&gt;
+  &lt;text x="430" y="390" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;23,40 EUR&lt;/text&gt;
+  &lt;text x="550" y="390" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;23,40 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="415" font-family="Arial, sans-serif" font-size="11"&gt;AWS CloudFront CDN&lt;/text&gt;
+  &lt;text x="340" y="415" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;1&lt;/text&gt;
+  &lt;text x="430" y="415" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;45,70 EUR&lt;/text&gt;
+  &lt;text x="550" y="415" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;45,70 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="440" font-family="Arial, sans-serif" font-size="11"&gt;AWS RDS PostgreSQL&lt;/text&gt;
+  &lt;text x="340" y="440" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;1&lt;/text&gt;
+  &lt;text x="430" y="440" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;36,50 EUR&lt;/text&gt;
+  &lt;text x="550" y="440" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;36,50 EUR&lt;/text&gt;
+
+  &lt;line x1="40" y1="460" x2="560" y2="460" stroke="#ccc" stroke-width="1"/&gt;
+
+  &lt;!-- Totals --&gt;
+  &lt;text x="400" y="490" font-family="Arial, sans-serif" font-size="11"&gt;Base imponible:&lt;/text&gt;
+  &lt;text x="550" y="490" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;248,10 EUR&lt;/text&gt;
+
+  &lt;text x="400" y="515" font-family="Arial, sans-serif" font-size="11"&gt;IVA (21%):&lt;/text&gt;
+  &lt;text x="550" y="515" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;52,10 EUR&lt;/text&gt;
+
+  &lt;line x1="400" y1="530" x2="560" y2="530" stroke="#000" stroke-width="2"/&gt;
+
+  &lt;rect x="390" y="540" width="170" height="30" fill="#FF9900" rx="4"/&gt;
+  &lt;text x="400" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#fff"&gt;TOTAL:&lt;/text&gt;
+  &lt;text x="550" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#fff"&gt;300,20 EUR&lt;/text&gt;
+
+  &lt;!-- Payment info --&gt;
+  &lt;line x1="40" y1="590" x2="560" y2="590" stroke="#ccc" stroke-width="1"/&gt;
+  &lt;text x="40" y="615" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333"&gt;FORMA DE PAGO&lt;/text&gt;
+  &lt;text x="40" y="635" font-family="Arial, sans-serif" font-size="11"&gt;Domiciliacion bancaria - Cargo en cuenta&lt;/text&gt;
+  &lt;text x="40" y="655" font-family="Arial, sans-serif" font-size="9" fill="#666"&gt;Ref. pago: PAY-AMZ-2026-0313-9921&lt;/text&gt;
+
+  &lt;!-- Footer --&gt;
+  &lt;line x1="40" y1="690" x2="560" y2="690" stroke="#ccc" stroke-width="1"/&gt;
+  &lt;text x="300" y="720" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#999"&gt;Amazon EU S.a.r.l. - Societe a responsabilite limitee&lt;/text&gt;
+  &lt;text x="300" y="735" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#999"&gt;5, Rue Plaetis, L-2338 Luxembourg&lt;/text&gt;
+  &lt;text x="300" y="750" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#999"&gt;Registro Mercantil de Luxemburgo: B-101818&lt;/text&gt;
+
+  &lt;text x="300" y="790" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#bbb"&gt;Este documento sirve como factura a efectos fiscales conforme al RD 1619/2012&lt;/text&gt;
+&lt;/svg&gt;

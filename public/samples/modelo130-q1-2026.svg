@@ -1,0 +1,86 @@
+&lt;svg width="600" height="840" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;rect width="600" height="840" fill="#ffffff"/&gt;
+  &lt;rect x="20" y="20" width="560" height="800" fill="none" stroke="#cccccc" stroke-width="1"/&gt;
+
+  &lt;!-- AEAT Header --&gt;
+  &lt;rect x="40" y="40" width="520" height="55" fill="#003366" rx="4"/&gt;
+  &lt;text x="60" y="65" font-family="Arial, sans-serif" font-size="10" fill="#ffffff"&gt;Agencia Tributaria&lt;/text&gt;
+  &lt;text x="60" y="82" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff"&gt;MODELO 130&lt;/text&gt;
+  &lt;text x="540" y="65" font-family="Arial, sans-serif" font-size="9" text-anchor="end" fill="#cce0ff"&gt;Impuesto sobre la Renta&lt;/text&gt;
+  &lt;text x="540" y="80" font-family="Arial, sans-serif" font-size="9" text-anchor="end" fill="#cce0ff"&gt;de las Personas Fisicas&lt;/text&gt;
+
+  &lt;text x="300" y="120" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle"&gt;Pago fraccionado - Actividades economicas&lt;/text&gt;
+  &lt;text x="300" y="138" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666"&gt;Estimacion directa&lt;/text&gt;
+
+  &lt;line x1="40" y1="150" x2="560" y2="150" stroke="#003366" stroke-width="2"/&gt;
+
+  &lt;!-- Identification --&gt;
+  &lt;rect x="40" y="160" width="520" height="25" fill="#e8f0fe"/&gt;
+  &lt;text x="50" y="177" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#003366"&gt;IDENTIFICACION&lt;/text&gt;
+
+  &lt;text x="50" y="205" font-family="Arial, sans-serif" font-size="11"&gt;NIF:&lt;/text&gt;
+  &lt;text x="130" y="205" font-family="Arial, sans-serif" font-size="11" font-weight="bold"&gt;55667788D&lt;/text&gt;
+
+  &lt;text x="250" y="205" font-family="Arial, sans-serif" font-size="11"&gt;Apellidos y nombre:&lt;/text&gt;
+  &lt;text x="400" y="205" font-family="Arial, sans-serif" font-size="11" font-weight="bold"&gt;Lopez Martin, Javier&lt;/text&gt;
+
+  &lt;text x="50" y="230" font-family="Arial, sans-serif" font-size="11"&gt;Ejercicio:&lt;/text&gt;
+  &lt;text x="130" y="230" font-family="Arial, sans-serif" font-size="11"&gt;2026&lt;/text&gt;
+
+  &lt;text x="250" y="230" font-family="Arial, sans-serif" font-size="11"&gt;Periodo:&lt;/text&gt;
+  &lt;text x="330" y="230" font-family="Arial, sans-serif" font-size="11" font-weight="bold"&gt;1T (Enero - Marzo)&lt;/text&gt;
+
+  &lt;line x1="40" y1="250" x2="560" y2="250" stroke="#ccc" stroke-width="1"/&gt;
+
+  &lt;!-- Section I --&gt;
+  &lt;rect x="40" y="260" width="520" height="25" fill="#e8f0fe"/&gt;
+  &lt;text x="50" y="277" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#003366"&gt;I. ACTIVIDADES ECONOMICAS EN ESTIMACION DIRECTA&lt;/text&gt;
+
+  &lt;text x="50" y="310" font-family="Arial, sans-serif" font-size="11"&gt;[01] Ingresos integros del trimestre&lt;/text&gt;
+  &lt;text x="550" y="310" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="end"&gt;12.450,00 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="340" font-family="Arial, sans-serif" font-size="11"&gt;[02] Gastos fiscalmente deducibles&lt;/text&gt;
+  &lt;text x="550" y="340" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;4.230,00 EUR&lt;/text&gt;
+
+  &lt;line x1="350" y1="355" x2="560" y2="355" stroke="#ccc" stroke-width="1"/&gt;
+
+  &lt;text x="50" y="375" font-family="Arial, sans-serif" font-size="11" font-weight="bold"&gt;[03] Rendimiento neto (01 - 02)&lt;/text&gt;
+  &lt;text x="550" y="375" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="end"&gt;8.220,00 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="405" font-family="Arial, sans-serif" font-size="11"&gt;[04] 20% de [03]&lt;/text&gt;
+  &lt;text x="550" y="405" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;1.644,00 EUR&lt;/text&gt;
+
+  &lt;line x1="40" y1="425" x2="560" y2="425" stroke="#ccc" stroke-width="1"/&gt;
+
+  &lt;!-- Section II --&gt;
+  &lt;rect x="40" y="435" width="520" height="25" fill="#e8f0fe"/&gt;
+  &lt;text x="50" y="452" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#003366"&gt;II. LIQUIDACION&lt;/text&gt;
+
+  &lt;text x="50" y="485" font-family="Arial, sans-serif" font-size="11"&gt;[07] Suma de pagos fraccionados anteriores&lt;/text&gt;
+  &lt;text x="550" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;0,00 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="515" font-family="Arial, sans-serif" font-size="11"&gt;[12] Retenciones e ingresos a cuenta&lt;/text&gt;
+  &lt;text x="550" y="515" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;0,00 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="545" font-family="Arial, sans-serif" font-size="11"&gt;[16] Pagos fraccionados ingresados anteriormente&lt;/text&gt;
+  &lt;text x="550" y="545" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;0,00 EUR&lt;/text&gt;
+
+  &lt;line x1="40" y1="565" x2="560" y2="565" stroke="#003366" stroke-width="2"/&gt;
+
+  &lt;!-- Result --&gt;
+  &lt;rect x="40" y="575" width="520" height="40" fill="#e8f0fe" rx="4" stroke="#003366" stroke-width="1"/&gt;
+  &lt;text x="50" y="600" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#003366"&gt;[19] RESULTADO DE LA AUTOLIQUIDACION:&lt;/text&gt;
+  &lt;text x="550" y="600" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#003366"&gt;2.055,00 EUR&lt;/text&gt;
+
+  &lt;!-- Signature area --&gt;
+  &lt;text x="40" y="650" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333"&gt;INGRESO&lt;/text&gt;
+  &lt;text x="40" y="670" font-family="Arial, sans-serif" font-size="10" fill="#666"&gt;Importe: 2.055,00 EUR&lt;/text&gt;
+  &lt;text x="40" y="690" font-family="Arial, sans-serif" font-size="10" fill="#666"&gt;Cuenta IBAN: ES** **** **** ** **********&lt;/text&gt;
+
+  &lt;text x="40" y="730" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333"&gt;FIRMA&lt;/text&gt;
+  &lt;text x="40" y="750" font-family="Arial, sans-serif" font-size="10" fill="#666"&gt;Fecha: 15/03/2026&lt;/text&gt;
+  &lt;line x1="40" y1="780" x2="200" y2="780" stroke="#ccc" stroke-width="1" stroke-dasharray="4,2"/&gt;
+
+  &lt;!-- Footer --&gt;
+  &lt;text x="300" y="810" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#999"&gt;Modelo aprobado por Orden EHA/672/2007 - Agencia Estatal de Administracion Tributaria&lt;/text&gt;
+&lt;/svg&gt;

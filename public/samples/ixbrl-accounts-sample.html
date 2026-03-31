@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" 
+      xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+      xmlns:xbrli="http://www.xbrl.org/2003/instance"
+      xmlns:uk-bus="http://xbrl.frc.org.uk/cd/2021-01-01/business">
+<head>
+    <meta charset="UTF-8">
+    <title>iXBRL Accounts - Sample Company Limited</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+        h1 { color: #333; border-bottom: 2px solid #0066cc; padding-bottom: 10px; }
+        h2 { color: #0066cc; margin-top: 30px; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #0066cc; color: white; }
+        .amount { text-align: right; font-family: monospace; }
+        .note { font-size: 0.9em; color: #666; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>
+        <ix:nonNumeric name="uk-bus:EntityCurrentLegalOrRegisteredName" contextRef="period">
+            SAMPLE COMPANY LIMITED
+        </ix:nonNumeric>
+    </h1>
+    
+    <p>
+        Company Number: 
+        <ix:nonNumeric name="uk-bus:UKCompaniesHouseRegisteredNumber" contextRef="period">
+            12345678
+        </ix:nonNumeric>
+    </p>
+    
+    <h2>Statutory Accounts</h2>
+    <p>
+        For the year ended 
+        <ix:nonNumeric name="uk-bus:BalanceSheetDate" contextRef="period" format="ixt:datelonguk">
+            31 March 2024
+        </ix:nonNumeric>
+    </p>
+
+    <h2>Profit and Loss Account</h2>
+    <table>
+        <tr>
+            <th>Description</th>
+            <th class="amount">Amount (£)</th>
+        </tr>
+        <tr>
+            <td>Turnover</td>
+            <td class="amount">
+                <ix:nonFraction name="uk-bus:Turnover" contextRef="period" unitRef="GBP" decimals="0">
+                    500,000
+                </ix:nonFraction>
+            </td>
+        </tr>
+        <tr>
+            <td>Cost of sales</td>
+            <td class="amount">
+                (<ix:nonFraction name="uk-bus:CostSales" contextRef="period" unitRef="GBP" decimals="0">
+                    350,000
+                </ix:nonFraction>)
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Gross profit</strong></td>
+            <td class="amount">
+                <strong><ix:nonFraction name="uk-bus:GrossProfit" contextRef="period" unitRef="GBP" decimals="0">
+                    150,000
+                </ix:nonFraction></strong>
+            </td>
+        </tr>
+        <tr>
+            <td>Administrative expenses</td>
+            <td class="amount">
+                (<ix:nonFraction name="uk-bus:AdministrativeExpenses" contextRef="period" unitRef="GBP" decimals="0">
+                    75,000
+                </ix:nonFraction>)
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Operating profit</strong></td>
+            <td class="amount">
+                <strong><ix:nonFraction name="uk-bus:OperatingProfit" contextRef="period" unitRef="GBP" decimals="0">
+                    75,000
+                </ix:nonFraction></strong>
+            </td>
+        </tr>
+        <tr>
+            <td>Interest receivable</td>
+            <td class="amount">
+                <ix:nonFraction name="uk-bus:InterestReceivable" contextRef="period" unitRef="GBP" decimals="0">
+                    5,000
+                </ix:nonFraction>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Profit before tax</strong></td>
+            <td class="amount">
+                <strong><ix:nonFraction name="uk-bus:ProfitBeforeTax" contextRef="period" unitRef="GBP" decimals="0">
+                    80,000
+                </ix:nonFraction></strong>
+            </td>
+        </tr>
+        <tr>
+            <td>Tax on profit</td>
+            <td class="amount">
+                (<ix:nonFraction name="uk-bus:TaxOnProfit" contextRef="period" unitRef="GBP" decimals="0">
+                    15,200
+                </ix:nonFraction>)
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Profit for the financial year</strong></td>
+            <td class="amount">
+                <strong><ix:nonFraction name="uk-bus:ProfitForFinancialYear" contextRef="period" unitRef="GBP" decimals="0">
+                    64,800
+                </ix:nonFraction></strong>
+            </td>
+        </tr>
+    </table>
+
+    <h2>Balance Sheet</h2>
+    <table>
+        <tr>
+            <th>Description</th>
+            <th class="amount">Amount (£)</th>
+        </tr>
+        <tr>
+            <td><strong>Fixed assets</strong></td>
+            <td class="amount">
+                <strong><ix:nonFraction name="uk-bus:FixedAssets" contextRef="period-end" unitRef="GBP" decimals="0">
+                    200,000
+                </ix:nonFraction></strong>
+            </td>
+        </tr>
+        <tr>
+            <td>Current assets</td>
+            <td class="amount">
+                <ix:nonFraction name="uk-bus:CurrentAssets" contextRef="period-end" unitRef="GBP" decimals="0">
+                    150,000
+                </ix:nonFraction>
+            </td>
+        </tr>
+        <tr>
+            <td>Current liabilities</td>
+            <td class="amount">
+                (<ix:nonFraction name="uk-bus:CurrentLiabilities" contextRef="period-end" unitRef="GBP" decimals="0">
+                    100,000
+                </ix:nonFraction>)
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Net current assets</strong></td>
+            <td class="amount">
+                <strong><ix:nonFraction name="uk-bus:NetCurrentAssets" contextRef="period-end" unitRef="GBP" decimals="0">
+                    50,000
+                </ix:nonFraction></strong>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Total assets less current liabilities</strong></td>
+            <td class="amount">
+                <strong><ix:nonFraction name="uk-bus:TotalAssetsLessCurrentLiabilities" contextRef="period-end" unitRef="GBP" decimals="0">
+                    250,000
+                </ix:nonFraction></strong>
+            </td>
+        </tr>
+    </table>
+
+    <h2>Capital and Reserves</h2>
+    <table>
+        <tr>
+            <th>Description</th>
+            <th class="amount">Amount (£)</th>
+        </tr>
+        <tr>
+            <td>Called up share capital</td>
+            <td class="amount">
+                <ix:nonFraction name="uk-bus:CalledUpShareCapital" contextRef="period-end" unitRef="GBP" decimals="0">
+                    100,000
+                </ix:nonFraction>
+            </td>
+        </tr>
+        <tr>
+            <td>Profit and loss account</td>
+            <td class="amount">
+                <ix:nonFraction name="uk-bus:ProfitLossAccountReserve" contextRef="period-end" unitRef="GBP" decimals="0">
+                    150,000
+                </ix:nonFraction>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Shareholders' funds</strong></td>
+            <td class="amount">
+                <strong><ix:nonFraction name="uk-bus:ShareholderFunds" contextRef="period-end" unitRef="GBP" decimals="0">
+                    250,000
+                </ix:nonFraction></strong>
+            </td>
+        </tr>
+    </table>
+
+    <div class="note">
+        <p><strong>Note:</strong> This is an iXBRL (Inline eXtensible Business Reporting Language) document. 
+        The financial data is tagged with XBRL markup, making it machine-readable for HMRC's digital filing system 
+        while remaining human-readable in a web browser.</p>
+    </div>
+
+    <!-- Hidden XBRL contexts and units -->
+    <ix:hidden>
+        <xbrli:context id="period">
+            <xbrli:entity>
+                <xbrli:identifier scheme="http://www.companieshouse.gov.uk/">12345678</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+                <xbrli:startDate>2023-04-01</xbrli:startDate>
+                <xbrli:endDate>2024-03-31</xbrli:endDate>
+            </xbrli:period>
+        </xbrli:context>
+        
+        <xbrli:context id="period-end">
+            <xbrli:entity>
+                <xbrli:identifier scheme="http://www.companieshouse.gov.uk/">12345678</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+                <xbrli:instant>2024-03-31</xbrli:instant>
+            </xbrli:period>
+        </xbrli:context>
+        
+        <xbrli:unit id="GBP">
+            <xbrli:measure>iso4217:GBP</xbrli:measure>
+        </xbrli:unit>
+    </ix:hidden>
+</body>
+</html>

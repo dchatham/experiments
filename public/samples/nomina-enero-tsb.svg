@@ -1,0 +1,112 @@
+&lt;svg width="600" height="840" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;rect width="600" height="840" fill="#ffffff"/&gt;
+  &lt;rect x="20" y="20" width="560" height="800" fill="none" stroke="#cccccc" stroke-width="1"/&gt;
+
+  &lt;!-- Company Logo Area --&gt;
+  &lt;rect x="40" y="40" width="180" height="40" rx="4" fill="#1a1a2e" stroke="#1a1a2e"/&gt;
+  &lt;text x="130" y="65" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff"&gt;TECH SOLUTIONS BCN&lt;/text&gt;
+
+  &lt;text x="560" y="55" font-family="Arial, sans-serif" font-size="9" text-anchor="end" fill="#999"&gt;CIF: B11223344&lt;/text&gt;
+  &lt;text x="560" y="70" font-family="Arial, sans-serif" font-size="9" text-anchor="end" fill="#999"&gt;Av. Diagonal 211, 08018 Barcelona&lt;/text&gt;
+
+  &lt;!-- Title --&gt;
+  &lt;text x="300" y="115" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle"&gt;NOMINA&lt;/text&gt;
+  &lt;text x="300" y="138" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#666"&gt;Periodo: Enero 2026&lt;/text&gt;
+
+  &lt;line x1="40" y1="155" x2="560" y2="155" stroke="#000" stroke-width="1.5"/&gt;
+
+  &lt;!-- Employee Info --&gt;
+  &lt;text x="40" y="180" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333"&gt;DATOS DEL TRABAJADOR&lt;/text&gt;
+
+  &lt;!-- Blurry name simulation --&gt;
+  &lt;text x="40" y="205" font-family="Arial, sans-serif" font-size="11"&gt;Empleado:&lt;/text&gt;
+  &lt;text x="200" y="205" font-family="Arial, sans-serif" font-size="11" fill="#bbb"&gt;[nombre parcialmente ilegible]&lt;/text&gt;
+  &lt;rect x="195" y="193" width="200" height="16" fill="none" stroke="#cc0000" stroke-width="1" stroke-dasharray="3,2" rx="2"/&gt;
+
+  &lt;text x="40" y="225" font-family="Arial, sans-serif" font-size="11"&gt;NIF:&lt;/text&gt;
+  &lt;text x="200" y="225" font-family="Arial, sans-serif" font-size="11"&gt;B11223344&lt;/text&gt;
+
+  &lt;text x="40" y="245" font-family="Arial, sans-serif" font-size="11"&gt;Categoria:&lt;/text&gt;
+  &lt;text x="200" y="245" font-family="Arial, sans-serif" font-size="11"&gt;Desarrollador Full Stack&lt;/text&gt;
+
+  &lt;text x="40" y="265" font-family="Arial, sans-serif" font-size="11"&gt;N. Afiliacion SS:&lt;/text&gt;
+  &lt;text x="200" y="265" font-family="Arial, sans-serif" font-size="11"&gt;08/98765432/10&lt;/text&gt;
+
+  &lt;text x="350" y="205" font-family="Arial, sans-serif" font-size="11"&gt;Empresa:&lt;/text&gt;
+  &lt;text x="450" y="205" font-family="Arial, sans-serif" font-size="11" font-weight="bold"&gt;Tech Solutions BCN&lt;/text&gt;
+
+  &lt;text x="350" y="225" font-family="Arial, sans-serif" font-size="11"&gt;CCC:&lt;/text&gt;
+  &lt;text x="450" y="225" font-family="Arial, sans-serif" font-size="11"&gt;08/9876543/21&lt;/text&gt;
+
+  &lt;line x1="40" y1="285" x2="560" y2="285" stroke="#ccc" stroke-width="1"/&gt;
+
+  &lt;!-- Devengos Header --&gt;
+  &lt;rect x="40" y="295" width="520" height="25" fill="#f5f5f5"/&gt;
+  &lt;text x="50" y="312" font-family="Arial, sans-serif" font-size="10" font-weight="bold"&gt;I. DEVENGOS&lt;/text&gt;
+  &lt;text x="400" y="312" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="end"&gt;Unidades&lt;/text&gt;
+  &lt;text x="550" y="312" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="end"&gt;Importe&lt;/text&gt;
+
+  &lt;text x="50" y="345" font-family="Arial, sans-serif" font-size="11"&gt;Salario base&lt;/text&gt;
+  &lt;text x="400" y="345" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;31 dias&lt;/text&gt;
+  &lt;text x="550" y="345" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;2.100,00 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="370" font-family="Arial, sans-serif" font-size="11"&gt;Complemento puesto&lt;/text&gt;
+  &lt;text x="550" y="370" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;450,00 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="395" font-family="Arial, sans-serif" font-size="11"&gt;Plus transporte&lt;/text&gt;
+  &lt;text x="550" y="395" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;150,00 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="420" font-family="Arial, sans-serif" font-size="11"&gt;Plus convenio&lt;/text&gt;
+  &lt;text x="550" y="420" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;150,00 EUR&lt;/text&gt;
+
+  &lt;line x1="400" y1="435" x2="560" y2="435" stroke="#000" stroke-width="1"/&gt;
+  &lt;text x="350" y="455" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="end"&gt;Total devengos:&lt;/text&gt;
+  &lt;text x="550" y="455" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="end"&gt;2.850,00 EUR&lt;/text&gt;
+
+  &lt;line x1="40" y1="470" x2="560" y2="470" stroke="#ccc" stroke-width="1"/&gt;
+
+  &lt;!-- Deducciones --&gt;
+  &lt;rect x="40" y="480" width="520" height="25" fill="#f5f5f5"/&gt;
+  &lt;text x="50" y="497" font-family="Arial, sans-serif" font-size="10" font-weight="bold"&gt;II. DEDUCCIONES&lt;/text&gt;
+  &lt;text x="400" y="497" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="end"&gt;%&lt;/text&gt;
+  &lt;text x="550" y="497" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="end"&gt;Importe&lt;/text&gt;
+
+  &lt;text x="50" y="530" font-family="Arial, sans-serif" font-size="11"&gt;Contingencias comunes&lt;/text&gt;
+  &lt;text x="400" y="530" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;4,70%&lt;/text&gt;
+  &lt;text x="550" y="530" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;133,95 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="555" font-family="Arial, sans-serif" font-size="11"&gt;Desempleo&lt;/text&gt;
+  &lt;text x="400" y="555" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;1,55%&lt;/text&gt;
+  &lt;text x="550" y="555" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;44,18 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="580" font-family="Arial, sans-serif" font-size="11"&gt;Formacion profesional&lt;/text&gt;
+  &lt;text x="400" y="580" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;0,10%&lt;/text&gt;
+  &lt;text x="550" y="580" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;8,93 EUR&lt;/text&gt;
+
+  &lt;text x="50" y="605" font-family="Arial, sans-serif" font-size="11"&gt;IRPF&lt;/text&gt;
+  &lt;text x="400" y="605" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;17,50%&lt;/text&gt;
+  &lt;text x="550" y="605" font-family="Arial, sans-serif" font-size="11" text-anchor="end"&gt;498,75 EUR&lt;/text&gt;
+
+  &lt;line x1="400" y1="620" x2="560" y2="620" stroke="#000" stroke-width="1"/&gt;
+  &lt;text x="350" y="640" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="end"&gt;Total deducciones:&lt;/text&gt;
+  &lt;text x="550" y="640" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="end"&gt;685,81 EUR&lt;/text&gt;
+
+  &lt;line x1="40" y1="660" x2="560" y2="660" stroke="#000" stroke-width="2"/&gt;
+
+  &lt;!-- Net --&gt;
+  &lt;rect x="40" y="670" width="520" height="35" fill="#f0f8e8" stroke="#3B6D11" stroke-width="1" rx="4"/&gt;
+  &lt;text x="50" y="693" font-family="Arial, sans-serif" font-size="13" font-weight="bold"&gt;LIQUIDO A PERCIBIR:&lt;/text&gt;
+  &lt;text x="550" y="693" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="end"&gt;2.164,19 EUR&lt;/text&gt;
+
+  &lt;!-- Footer --&gt;
+  &lt;text x="40" y="740" font-family="Arial, sans-serif" font-size="9" fill="#999"&gt;Forma de pago: Transferencia bancaria&lt;/text&gt;
+  &lt;text x="40" y="755" font-family="Arial, sans-serif" font-size="9" fill="#999"&gt;IBAN: ES76 0049 1234 56 2345678901&lt;/text&gt;
+
+  &lt;text x="300" y="790" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#999"&gt;Recibo conforme del trabajador&lt;/text&gt;
+
+  &lt;line x1="120" y1="800" x2="260" y2="800" stroke="#ccc" stroke-width="1" stroke-dasharray="4,2"/&gt;
+  &lt;text x="190" y="815" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#bbb"&gt;Firma empresa&lt;/text&gt;
+
+  &lt;line x1="340" y1="800" x2="480" y2="800" stroke="#ccc" stroke-width="1" stroke-dasharray="4,2"/&gt;
+  &lt;text x="410" y="815" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#bbb"&gt;Firma trabajador&lt;/text&gt;
+&lt;/svg&gt;

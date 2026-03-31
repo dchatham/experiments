@@ -1,0 +1,69 @@
+<svg width="800" height="1100" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1100" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="1060" fill="none" stroke="#000000" stroke-width="2"/>
+  
+  <!-- Header -->
+  <rect x="40" y="40" width="720" height="60" fill="#00703c"/>
+  <text x="400" y="75" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">CT600 - Tax Payable Summary</text>
+  
+  <!-- Company Reference -->
+  <text x="50" y="130" font-family="Arial, sans-serif" font-size="11">Company UTR: 1234567890</text>
+  <text x="650" y="130" font-family="Arial, sans-serif" font-size="11">Page 3 of 3</text>
+  
+  <!-- Tax Summary -->
+  <rect x="40" y="150" width="720" height="60" fill="#e8f4f8"/>
+  <text x="400" y="185" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Tax Summary</text>
+  
+  <!-- Tax Calculation Details -->
+  <rect x="40" y="220" width="720" height="250" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="50" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Tax liability for this return</text>
+  
+  <text x="50" y="285" font-family="Arial, sans-serif" font-size="12">Corporation Tax</text>
+  <text x="650" y="285" font-family="Arial, sans-serif" font-size="14">£62,852</text>
+  
+  <text x="50" y="315" font-family="Arial, sans-serif" font-size="12">Less: Tax already paid</text>
+  <text x="650" y="315" font-family="Arial, sans-serif" font-size="14">£0</text>
+  
+  <line x1="600" y1="330" x2="750" y2="330" stroke="#000000" stroke-width="2"/>
+  
+  <rect x="40" y="340" width="720" height="50" fill="#fffacd"/>
+  <text x="50" y="370" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Tax payable</text>
+  <text x="650" y="370" font-family="Arial, sans-serif" font-size="20" font-weight="bold">£62,852</text>
+  
+  <text x="50" y="420" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Payment due date:</text>
+  <text x="250" y="420" font-family="Arial, sans-serif" font-size="11">1 January 2024</text>
+  
+  <text x="50" y="445" font-family="Arial, sans-serif" font-size="10" fill="#666666">Payment must be made 9 months and 1 day after the end of the accounting period</text>
+  
+  <!-- Supporting Documents -->
+  <rect x="40" y="490" width="720" height="140" fill="#f0f0f0" stroke="#000000"/>
+  <text x="50" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Supporting documents attached</text>
+  
+  <text x="50" y="545" font-family="Arial, sans-serif" font-size="11">☑ Company accounts</text>
+  <text x="50" y="570" font-family="Arial, sans-serif" font-size="11">☑ Tax computation</text>
+  <text x="50" y="595" font-family="Arial, sans-serif" font-size="11">☑ Corporation Tax self-assessment</text>
+  <text x="50" y="620" font-family="Arial, sans-serif" font-size="11">☑ iXBRL accounts</text>
+  
+  <!-- Declaration -->
+  <rect x="40" y="650" width="720" height="200" fill="#e8f4f8" stroke="#000000"/>
+  <text x="50" y="675" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Declaration</text>
+  
+  <text x="50" y="705" font-family="Arial, sans-serif" font-size="10">I declare that the information given in this Company Tax Return and any</text>
+  <text x="50" y="720" font-family="Arial, sans-serif" font-size="10">accompanying documents is correct and complete to the best of my knowledge</text>
+  <text x="50" y="735" font-family="Arial, sans-serif" font-size="10">and belief.</text>
+  
+  <text x="50" y="770" font-family="Arial, sans-serif" font-size="10">Name: <tspan font-weight="bold">Sarah Johnson</tspan></text>
+  <text x="50" y="790" font-family="Arial, sans-serif" font-size="10">Capacity: <tspan font-weight="bold">Company Director</tspan></text>
+  
+  <text x="50" y="820" font-family="Arial, sans-serif" font-size="10">Date: <tspan font-weight="bold">31/12/2023</tspan></text>
+  
+  <!-- Important Notice -->
+  <rect x="40" y="870" width="720" height="100" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+  <text x="400" y="900" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Important</text>
+  <text x="400" y="925" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">This return must be filed within 12 months of the end of the accounting period.</text>
+  <text x="400" y="945" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">Late filing penalties will apply if the return is submitted after the deadline.</text>
+  
+  <!-- Footer -->
+  <text x="400" y="1000" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#666666">HMRC 12/23</text>
+  <text x="400" y="1060" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#666666">CT600 (2023) Page 3 of 3</text>
+</svg>

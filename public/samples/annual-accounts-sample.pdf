@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources <<
+/Font <<
+/F1 4 0 R
+>>
+>>
+/MediaBox [0 0 612 792]
+/Contents 5 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+>>
+endobj
+5 0 obj
+<<
+/Length 1100
+>>
+stream
+BT
+/F1 16 Tf
+50 750 Td
+(SAMPLE COMPANY LIMITED) Tj
+0 -25 Td
+(Company Number: 12345678) Tj
+/F1 14 Tf
+0 -40 Td
+(STATUTORY ACCOUNTS) Tj
+0 -20 Td
+(For the year ended 31 March 2024) Tj
+/F1 12 Tf
+0 -50 Td
+(PROFIT AND LOSS ACCOUNT) Tj
+0 -30 Td
+(Turnover: £500,000) Tj
+0 -20 Td
+(Cost of sales: \(£350,000\)) Tj
+0 -20 Td
+(Gross profit: £150,000) Tj
+0 -20 Td
+(Administrative expenses: \(£75,000\)) Tj
+0 -20 Td
+(Operating profit: £75,000) Tj
+0 -20 Td
+(Interest receivable: £5,000) Tj
+0 -20 Td
+(Profit before tax: £80,000) Tj
+0 -20 Td
+(Tax on profit: \(£15,200\)) Tj
+0 -20 Td
+(Profit for the financial year: £64,800) Tj
+0 -50 Td
+(BALANCE SHEET) Tj
+0 -30 Td
+(Fixed assets: £200,000) Tj
+0 -20 Td
+(Current assets: £150,000) Tj
+0 -20 Td
+(Current liabilities: \(£100,000\)) Tj
+0 -20 Td
+(Net current assets: £50,000) Tj
+0 -20 Td
+(Total assets less current liabilities: £250,000) Tj
+0 -30 Td
+(Capital and reserves:) Tj
+0 -20 Td
+(Called up share capital: £100,000) Tj
+0 -20 Td
+(Profit and loss account: £150,000) Tj
+0 -20 Td
+(Shareholders' funds: £250,000) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f
+0000000009 00000 n
+0000000058 00000 n
+0000000115 00000 n
+0000000262 00000 n
+0000000351 00000 n
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+1502
+%%EOF

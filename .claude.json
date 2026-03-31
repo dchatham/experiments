@@ -1,0 +1,312 @@
+{
+  "numStartups": 3,
+  "installMethod": "native",
+  "autoUpdates": false,
+  "tipsHistory": {
+    "new-user-warmup": 1,
+    "plan-mode-for-complex-tasks": 1,
+    "memory-command": 1,
+    "theme-command": 1,
+    "status-line": 2,
+    "prompt-queue": 2,
+    "enter-to-steer-in-relatime": 2,
+    "todo-list": 2,
+    "ide-upsell-external-terminal": 2,
+    "install-github-app": 2,
+    "install-slack-app": 2,
+    "drag-and-drop-images": 2,
+    "paste-images-mac": 3,
+    "double-esc-code-restore": 3,
+    "continue": 3,
+    "shift-tab": 3
+  },
+  "cachedGrowthBookFeatures": {
+    "tengu_1p_event_batch_config": {
+      "scheduledDelayMillis": 5000,
+      "maxExportBatchSize": 200,
+      "maxQueueSize": 8192
+    },
+    "tengu_mcp_tool_search": true,
+    "tengu_event_sampling_config": {},
+    "tengu_log_segment_events": false,
+    "tengu_log_datadog_events": true,
+    "tengu_marble_anvil": true,
+    "tengu_tool_pear": false,
+    "tengu_scarf_coffee": false,
+    "tengu_claudeai_mcp_connectors": true,
+    "tengu_keybinding_customization_release": true,
+    "tengu_slate_nexus": true,
+    "tengu_penguins_enabled": true,
+    "tengu_amber_quartz": false,
+    "tengu_thinkback": false,
+    "tengu_chomp_inflection": false,
+    "tengu_marble_sandcastle": true,
+    "tengu_penguins_off": null,
+    "tengu_copper_lantern": false,
+    "tengu_marble_lantern_disabled": false,
+    "tengu_vscode_review_upsell": false,
+    "tengu_vscode_onboarding": false,
+    "tengu_quiet_fern": true,
+    "tengu_slate_ridge": false,
+    "tengu_pebble_leaf_prune": false,
+    "tengu_mulberry_fog": false,
+    "tengu_coral_fern": true,
+    "tengu_bergotte_lantern": false,
+    "tengu_swann_brevity": "control",
+    "tengu_system_prompt_global_cache": true,
+    "enhanced_telemetry_beta": false,
+    "tengu_moth_copse": false,
+    "tengu_cache_plum_violet": true,
+    "tengu_streaming_tool_execution2": true,
+    "tengu_tool_search_unsupported_models": [
+      "haiku"
+    ],
+    "tengu_coral_whistle": false,
+    "tengu_fgts": false,
+    "tengu_plan_mode_interview_phase": false,
+    "tengu_tst_kx7": false,
+    "tengu_attribution_header": true,
+    "tengu_prompt_cache_1h_config": {
+      "allowlist": [
+        "repl_main_thread*",
+        "sdk"
+      ]
+    },
+    "tengu_pid_based_version_locking": true,
+    "tengu_streaming_text": false,
+    "tengu_silver_lantern": false,
+    "tengu-top-of-feed-tip": {
+      "tip": "",
+      "color": ""
+    },
+    "tengu_pr_status_cli": true,
+    "tengu_ccr_bridge": false,
+    "tengu_mcp_elicitation": false,
+    "tengu_post_compact_survey": false,
+    "tengu_birch_mist": true,
+    "tengu_scratch": false,
+    "tengu_tool_input_aliasing": false,
+    "tengu_session_memory": false,
+    "tengu_oak_drum": false,
+    "tengu_auto_background_agents": false,
+    "tengu_permission_explainer": true,
+    "tengu_destructive_command_warning": false,
+    "tengu_immediate_model_command": false,
+    "tengu_amber_prism": false,
+    "tengu_sm_compact": false,
+    "tengu_compact_cache_prefix": true,
+    "tengu_compact_streaming_retry": false,
+    "tengu_crystal_beam": {
+      "budgetTokens": 0
+    }
+  },
+  "firstStartTime": "2026-02-26T16:49:11.531Z",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "userID": "40271bb5801f8e4580f2781a763707e160d606ad7273254a925da0ef02c83786",
+  "penguinModeOrgEnabled": false,
+  "clientDataCache": {
+    "data": {},
+    "timestamp": 1772454972285
+  },
+  "cachedExtraUsageDisabledReason": "org_level_disabled",
+  "cachedChromeExtensionInstalled": false,
+  "changelogLastFetched": 1772125512053,
+  "autoUpdatesProtectedForNative": true,
+  "projects": {
+    "/Users/ainafahy": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {
+        "figma": {
+          "type": "http",
+          "url": "https://mcp.figma.com/mcp"
+        }
+      },
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "lastCost": 0.12207199999999999,
+      "lastAPIDuration": 4841,
+      "lastAPIDurationWithoutRetries": 4839,
+      "lastToolDuration": 0,
+      "lastDuration": 195094,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 3,
+      "lastTotalOutputTokens": 297,
+      "lastTotalCacheCreationInputTokens": 17512,
+      "lastTotalCacheReadInputTokens": 10364,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 1.98,
+      "lastFpsLow1Pct": 145.71,
+      "lastModelUsage": {
+        "claude-sonnet-4-6": {
+          "inputTokens": 3,
+          "outputTokens": 297,
+          "cacheReadInputTokens": 10364,
+          "cacheCreationInputTokens": 17512,
+          "webSearchRequests": 0,
+          "costUSD": 0.12207199999999999
+        }
+      },
+      "lastSessionId": "853cd9d4-6dd6-4952-8857-d078398141fd",
+      "lastSessionMetrics": {
+        "frame_duration_ms_count": 385,
+        "frame_duration_ms_min": 0.3382920000003651,
+        "frame_duration_ms_max": 15.037874999994528,
+        "frame_duration_ms_avg": 1.6407384233764097,
+        "frame_duration_ms_p50": 1.4345000000030268,
+        "frame_duration_ms_p95": 3.305883200000971,
+        "frame_duration_ms_p99": 6.70558300000382,
+        "pre_tool_hook_duration_ms_count": 1,
+        "pre_tool_hook_duration_ms_min": 2,
+        "pre_tool_hook_duration_ms_max": 2,
+        "pre_tool_hook_duration_ms_avg": 2,
+        "pre_tool_hook_duration_ms_p50": 2,
+        "pre_tool_hook_duration_ms_p95": 2,
+        "pre_tool_hook_duration_ms_p99": 2
+      }
+    },
+    "/Users/ainafahy/Documents/offsite": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "hasCompletedProjectOnboarding": true,
+      "lastCost": 0.12012524999999999,
+      "lastAPIDuration": 12862,
+      "lastAPIDurationWithoutRetries": 12860,
+      "lastToolDuration": 5522,
+      "lastDuration": 112651,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 2808,
+      "lastTotalOutputTokens": 587,
+      "lastTotalCacheCreationInputTokens": 6337,
+      "lastTotalCacheReadInputTokens": 108856,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 3.69,
+      "lastFpsLow1Pct": 186.53,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 141,
+          "outputTokens": 103,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0006559999999999999
+        },
+        "claude-sonnet-4-6": {
+          "inputTokens": 2667,
+          "outputTokens": 484,
+          "cacheReadInputTokens": 108856,
+          "cacheCreationInputTokens": 6337,
+          "webSearchRequests": 0,
+          "costUSD": 0.11946925
+        }
+      },
+      "lastSessionId": "89a2a48a-bfe8-43df-9bd9-34be3060f3e1",
+      "lastSessionMetrics": {
+        "frame_duration_ms_count": 412,
+        "frame_duration_ms_min": 0.33787499999743886,
+        "frame_duration_ms_max": 8.131041999993613,
+        "frame_duration_ms_avg": 1.3576870169900472,
+        "frame_duration_ms_p50": 1.1536249999990105,
+        "frame_duration_ms_p95": 2.816791549995829,
+        "frame_duration_ms_p99": 5.2887852499984636,
+        "pre_tool_hook_duration_ms_count": 2,
+        "pre_tool_hook_duration_ms_min": 1,
+        "pre_tool_hook_duration_ms_max": 2,
+        "pre_tool_hook_duration_ms_avg": 1.5,
+        "pre_tool_hook_duration_ms_p50": 1.5,
+        "pre_tool_hook_duration_ms_p95": 1.95,
+        "pre_tool_hook_duration_ms_p99": 1.99
+      }
+    }
+  },
+  "oauthAccount": {
+    "accountUuid": "ad2f8c21-cb29-4c85-9c33-d3b1ed744a55",
+    "emailAddress": "aina@candosa.com",
+    "organizationUuid": "7add6a5a-4c61-46ca-a777-0297b1d47d0f",
+    "hasExtraUsageEnabled": false,
+    "billingType": "stripe_subscription",
+    "accountCreatedAt": "2025-04-30T12:08:17.744623Z",
+    "subscriptionCreatedAt": "2026-02-20T08:46:15.691092Z",
+    "displayName": "Aïna",
+    "organizationRole": "user",
+    "workspaceRole": null,
+    "organizationName": "Candosa"
+  },
+  "claudeCodeFirstTokenDate": "2026-02-26T14:49:35.416384Z",
+  "appleTerminalSetupInProgress": false,
+  "appleTerminalBackupPath": "/Users/ainafahy/Library/Preferences/com.apple.Terminal.plist.bak",
+  "optionAsMetaKeyInstalled": true,
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.59",
+  "githubRepoPaths": {
+    "candosa/offsite": [
+      "/Users/ainafahy/Documents/offsite"
+    ]
+  },
+  "lastReleaseNotesSeen": "2.1.59",
+  "hasShownOpus46Notice": {
+    "7add6a5a-4c61-46ca-a777-0297b1d47d0f": true
+  },
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true,
+  "toolUsage": {
+    "Bash": {
+      "usageCount": 33,
+      "lastUsedAt": 1772181895524
+    },
+    "WebFetch": {
+      "usageCount": 4,
+      "lastUsedAt": 1772125778186
+    },
+    "Task": {
+      "usageCount": 1,
+      "lastUsedAt": 1772125787796
+    },
+    "mcp__claude_ai_Figma__get_design_context": {
+      "usageCount": 8,
+      "lastUsedAt": 1772182362497
+    },
+    "Read": {
+      "usageCount": 37,
+      "lastUsedAt": 1772182380165
+    },
+    "Glob": {
+      "usageCount": 3,
+      "lastUsedAt": 1772181573521
+    },
+    "TodoWrite": {
+      "usageCount": 16,
+      "lastUsedAt": 1772181839359
+    },
+    "Grep": {
+      "usageCount": 9,
+      "lastUsedAt": 1772181745900
+    },
+    "Write": {
+      "usageCount": 35,
+      "lastUsedAt": 1772130154179
+    },
+    "Edit": {
+      "usageCount": 37,
+      "lastUsedAt": 1772182387413
+    },
+    "TaskOutput": {
+      "usageCount": 2,
+      "lastUsedAt": 1772130538714
+    }
+  }
+}
